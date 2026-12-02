@@ -1,4 +1,4 @@
 {
   "name": "amb",
-  "description": "打破常规与反平庸的元技能（Antigravity 破局版）：支持 /amb 升维改写、/amb-moonshot 激进破局实验、/amb-push 独立红队推翻重做，内置外部裁判闭环与防圣旨机制，仅显式触发。"
+  "description": "打破常规与反平庸的跨平台元技能（Antigravity / DHS / Claude Code）：支持 /amb 升维改写、/amb-moonshot 激进破局实验、/amb-push 独立红队推翻重做，内置外部裁判闭环与防圣旨机制，仅显式触发。"
 }
